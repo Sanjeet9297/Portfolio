@@ -10,10 +10,10 @@ export const Bio = {
   ],
   description:
     // "I'm a results-oriented Full Stack Developer with 1.6 year of professional experience in designing, developing, and deploying scalable web and cross-platform mobile applications. I build and maintain robust web applications using MERN Stack (MongoDB, Express.js, React.js, Node.js) and PHP/Laravel, complemented by cross-platform mobile development using React Native. My technical focus includes RESTful API development, third-party integrations, performance optimization, and database management, ensuring reliable, user-centric digital solutions. I am currently working at Ardh Sainik Group, contributing to the development, maintenance, deployment, and enhancement of business-critical web and mobile applications while collaborating with cross-functional teams.",
-    "Full Stack Developer with 1.6+ years of experience building scalable web and mobile applications using MERN Stack, PHP/Laravel, and React Native. Currently working at Ardh Sainik Group, specializing in REST APIs, authentication, real-time communication, integrations, and production deployments.",
+    "Full Stack Developer with 1.9+ years of experience building scalable web and mobile applications using MERN Stack, PHP/Laravel, and React Native. Currently working at Ardh Sainik Group, specializing in REST APIs, authentication, real-time communication, integrations, and production deployments.",
   github: "https://github.com/Sanjeet9297",
   resume:
-    "https://drive.google.com/file/d/13_Qp9rImjFG7lRyd7zkZIivxOMgCn3M5/view?usp=sharing",
+    "https://drive.google.com/file/d/1OWqzhTwMyrTUC2K96BQNt6Kaall_-slF/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/sanjeet-kumar-722478258",
   twitter: "https://x.com/Sanjeet60282832?t=lzakqrTxB0WJ2qKB0Eqv_w&s=09",
   insta: "https://www.instagram.com/_itz_sanjeet_01/",
@@ -268,9 +268,9 @@ export const experiences = [
   },
   {
     id: 0,
-    img: "https://ardhsainikmall.com/public/web/img/logoo.jpg",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5fFSFiVCUsBm5YsKu_9HocdyCDJeEub77XFnC4VpSUA&s",
     role: "Full Stack Developer",
-    company: "ArdhSainik Group",
+    company: "Abhhyam Ventures India Pvt. Ltd.",
     date: "April 2026 – Present",
     desc: "Full Stack Developer with experience in developing scalable web and cross-platform mobile applications using MERN Stack, React Native, PHP, and Laravel. Focused on REST API integration, performance optimization, and delivering stable, user-friendly solutions. Currently working at Ardh Sainik Group, contributing to the development, maintenance, deployment, and enhancement of business-critical web and mobile applications while collaborating with cross-functional teams.",
     skills: [
